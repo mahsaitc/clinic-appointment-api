@@ -1,0 +1,11 @@
+## .NET build output
+bin/
+obj/
+
+## Local SQLite database (generated via `dotnet ef database update`)
+*.db
+*.db-shm
+*.db-wal
+
+## User-specific / local
+*.user
